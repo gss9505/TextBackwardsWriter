@@ -13,7 +13,7 @@ A simple C# utility for Windows designed to manipulate text input, offering two 
 ### Prerequisites
 
 * [.NET SDK](https://dotnet.microsoft.com/download) (Version 8.0 or later)
-* A C# compatible IDE (Visual Studio, VS Code, JetBrains Rider, etc.)
+* Visual Studio 2022/2026
 
 ### Installation and Setup
 
