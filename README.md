@@ -19,7 +19,7 @@ A simple C# utility for Windows designed to manipulate text input, offering two 
 
 1.  **Clone the Repository:**
     ```powershell
-    git clone [https://github.com/gss9505/TextBackwardsWriter.git](https://github.com/gss9505/TextBackwardsWriter.git)
+    git clone https://github.com/gss9505/TextBackwardsWriter.git
     ```
 
 2.  **Open the .sln file in Visual Studio 2022/2026:**
