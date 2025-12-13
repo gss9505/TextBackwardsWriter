@@ -48,6 +48,3 @@ The application is typically used by feeding it a sequence of strings. The outpu
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
 
-[Your Name/Username] – [@YourTwitterHandle] – [your.email@example.com]
-
-Project Link: [https://github.com/YourUsername/TextBackwardsWriter](https://github.com/YourUsername/TextBackwardsWriter)
