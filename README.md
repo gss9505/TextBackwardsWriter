@@ -41,7 +41,7 @@ The application is typically used by feeding it a sequence of strings. The outpu
 
 | Action | Description | Command/Button |
 | :--- | :--- | :--- |
-| **Input** | Submits a new line of text to be processed. | `[Input Field]` + `[Submit Button]` |
+| **Input** | Submits a new line of text to be processed directly in text field 
 | **Flush** | Clears the entire current output and resets the buffer. | `[Flush Button]` |
 
 ## License
