@@ -9,19 +9,26 @@ namespace WriteTextBackwards
             label2.Text = "Characters: 0 Words: 0";
             //Split by space to count words
             string[] splittedWords = richTextBox2.Text.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+            // increment word count if text is written in a new line except for empty lines
             richTextBox2.TextChanged += (s, e) =>
             {
-                //Count characters excluding spaces
+                // Count characters (no Whitespaces)
                 int charCount = 0;
                 foreach (char c in richTextBox2.Text)
                 {
-                    if (c != ' ')
+                    if (!char.IsWhiteSpace(c))
                         charCount++;
                 }
-                // Count words
-                int wordCount = richTextBox2.Text.Split(' ', StringSplitOptions.RemoveEmptyEntries).Length;
+
+                // Count words: Split after whitespace and break line
+                string[] separators = { " ", "\r\n", "\n", "\r" };
+                int wordCount = richTextBox2.Text
+                    .Split(separators, StringSplitOptions.RemoveEmptyEntries)
+                    .Length;
+
                 label2.Text = $"Characters: {charCount} Words: {wordCount}";
             };
+
 
         }
 
