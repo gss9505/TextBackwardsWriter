@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "E26uESPQLgU=",
+  "success": true,
+  "projectFilePath": "D:\\Dokumente\\MyC#Projects\\WriteTextBackwards\\WriteTextBackwards\\WriteTextBackwards.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gssan\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.0\\microsoft.net.illink.tasks.10.0.0.nupkg.sha512",
+    "C:\\Users\\gssan\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x86\\10.0.0\\microsoft.netcore.app.runtime.win-x86.10.0.0.nupkg.sha512",
+    "C:\\Users\\gssan\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x86\\10.0.0\\microsoft.windowsdesktop.app.runtime.win-x86.10.0.0.nupkg.sha512",
+    "C:\\Users\\gssan\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x86\\10.0.0\\microsoft.aspnetcore.app.runtime.win-x86.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
